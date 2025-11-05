@@ -1,0 +1,166 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>LunaHub — Design & Dev Studio</title>
+  <meta name="description" content="LunaHub — aesthetic dark portfolio & product site." />
+  <link rel="icon" href="assets/favicon.ico" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">
+        <div class="logo">🌙</div>
+        <div class="brand-text">
+          <span class="brand-name">LunaHub</span>
+          <small class="tagline">Design · Code · Moonlight</small>
+        </div>
+      </a>
+
+      <nav class="nav">
+        <a href="#about">About</a>
+        <a href="#projects">Projects</a>
+        <a href="#services">Services</a>
+        <a href="#contact" class="cta">Contact</a>
+      </nav>
+
+      <button class="mobile-toggle" aria-label="Open menu">☰</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1>LunaHub — where design meets code under moonlight.</h1>
+          <p>Create elegant web experiences with a touch of mystery. Portfolio, product pages, and minimal web apps — crafted with care.</p>
+          <p class="hero-actions">
+            <a href="#projects" class="btn btn-primary">See Projects</a>
+            <a href="#contact" class="btn btn-outline">Get in touch</a>
+          </p>
+        </div>
+
+        <div class="hero-card">
+          <div class="card">
+            <h3>Featured</h3>
+            <p>Night-mode portfolio template — ready for GitHub Pages.</p>
+            <ul>
+              <li>Responsive layout</li>
+              <li>CSS-only interactions</li>
+              <li>Easy to customize</li>
+            </ul>
+            <a href="#projects" class="link">Explore →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about">
+      <div class="container">
+        <h2>About LunaHub</h2>
+        <p>LunaHub is a small studio focused on elegant web experiences — minimal, accessible, and visually striking. We love dark themes, subtle gradients, and crisp typography.</p>
+      </div>
+    </section>
+
+    <section id="projects" class="section projects">
+      <div class="container">
+        <h2>Selected Projects</h2>
+        <div class="grid">
+          <article class="project">
+            <div class="p-meta">Portfolio</div>
+            <h3>Moonlight Portfolio</h3>
+            <p>Personal portfolio template with clean sections and project cards.</p>
+            <a class="project-link" href="#">View repo →</a>
+          </article>
+
+          <article class="project">
+            <div class="p-meta">Web App</div>
+            <h3>Night Tasker</h3>
+            <p>Dark-themed productivity app UI (static prototype).</p>
+            <a class="project-link" href="#">View repo →</a>
+          </article>
+
+          <article class="project">
+            <div class="p-meta">E-Commerce</div>
+            <h3>LunaShop</h3>
+            <p>Styled product landing with hero gallery and pricing.</p>
+            <a class="project-link" href="#">View repo →</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="services" class="section services">
+      <div class="container">
+        <h2>Services</h2>
+        <div class="services-grid">
+          <div class="service-card">
+            <h4>Design</h4>
+            <p>UI/UX, brand identity, and prototyping.</p>
+          </div>
+          <div class="service-card">
+            <h4>Development</h4>
+            <p>Responsive websites, React single-page apps, and static sites.</p>
+          </div>
+          <div class="service-card">
+            <h4>Deployment</h4>
+            <p>GitHub Pages, Netlify, Vercel — fast and simple deployment.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="container contact-grid">
+        <div>
+          <h2>Let's build something lunar.</h2>
+          <p>Interested in a project, collaboration, or just want to say hi? Send a message.</p>
+        </div>
+
+        <form class="contact-form" action="#" method="post">
+          <label>
+            <span>Name</span>
+            <input type="text" name="name" placeholder="Your name" required />
+          </label>
+
+          <label>
+            <span>Email</span>
+            <input type="email" name="email" placeholder="you@domain.com" required />
+          </label>
+
+          <label>
+            <span>Message</span>
+            <textarea name="message" rows="5" placeholder="Tell me about your project..." required></textarea>
+          </label>
+
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Send</button>
+            <small class="hint">Or email: hello@lunahub.example</small>
+          </div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>© <span id="year"></span> LunaHub — Crafted by Lady Coder</p>
+      <div class="socials">
+        <a href="#" aria-label="Twitter">Twitter</a>
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="Dribbble">Dribbble</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // small script for year + mobile nav toggle (optional)
+    document.getElementById('year').textContent = new Date().getFullYear();
+    const toggle = document.querySelector('.mobile-toggle');
+    const nav = document.querySelector('.nav');
+    toggle.addEventListener('click', () => nav.classList.toggle('open'));
+  </script>
+</body>
+</html>
